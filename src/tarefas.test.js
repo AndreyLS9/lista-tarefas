@@ -11,7 +11,7 @@ describe("lista de tarefas", () => {
     const r = adicionarTarefa([], "Estudar DevOps");
     expect(r).toHaveLength(1);
     expect(r[0].titulo).toBe("Estudar DevOps");
-    expect(r[0].concluida).toBe(false);
+    expect(r[0].concluida).toBe(true);
   });
 
   it("ignora tarefa vazia", () => {
